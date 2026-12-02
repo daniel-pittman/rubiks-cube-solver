@@ -129,7 +129,7 @@ Each phase was completed **100%** before moving to the next. When bugs were foun
 **You need Python installed.** Here's how to check and install:
 
 ```bash
-# Check if Python is installed (need 3.11 or higher)
+# Check if Python is installed (need 3.10 or higher)
 python3 --version
 
 # If not installed:
@@ -297,7 +297,7 @@ solver/
 
 | Component | Technology |
 |-----------|-----------|
-| **Backend** | Python 3.11+, Flask, Flask-SocketIO |
+| **Backend** | Python 3.10+, Flask, Flask-SocketIO |
 | **Frontend** | Vanilla JavaScript, Three.js, Socket.IO |
 | **Desktop** | PySide6 (Qt6), PyOpenGL |
 | **Core Logic** | NumPy for array operations |
